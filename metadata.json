@@ -1,0 +1,6 @@
+{
+  "name": "ጎጀይ ዕቁብ",
+  "description": "Gojey Equb - Offline Ethiopian Equb Manager with Ethiopian Calendar, Cumulative Daily Arrears & Full-Collection Winner Lock",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ጎጀይ ዕቁብ</string>
+    <string name="app_tagline">ዘመናዊ የዕቁብ አስተዳደር</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">ዋና ገፅ</string>
+    <string name="nav_groups">ቡድኖች</string>
+    <string name="nav_members">አባላት</string>
+    <string name="nav_payments">ክፍያ</string>
+    <string name="nav_more">ተጨማሪ</string>
+
+    <!-- Security & Anti-Tampering Gates -->
+    <string name="auto_time_blocked_title">ራስ-ሰር ቀን እና ሰዓት ያስፈልጋል</string>
+    <string name="auto_time_blocked_msg">የስልክዎ ቀን እና ሰዓት ወደ Automatic አልተቀናበረም! አፕሊኬሽኑን ለመክፈት መጀመሪያ Settings ውስጥ ገብተው Date &amp; Time ወደ Automatic ያስተካክሉ።</string>
+    <string name="open_date_settings">Date &amp; Time Settings ክፈት</string>
+    <string name="recheck_now">እንደገና ፈትሽ</string>
+
+    <string name="device_blocked_title">ያልተፈቀደ መሣሪያ</string>
+    <string name="device_blocked_msg">ይህ መተግበሪያ ከዚህ ስልክ ጋር አልተሳሰረም ወይም ያለፈቃድ (በXender/APK) ተገልብጧል። ለመረጃ ደህንነት መክፈት አይቻልም።</string>
+    <string name="device_integrity_failed">የመተግበሪያው ትክክለኛነት አልተረጋገጠም።</string>
+
+    <string name="login_title">የጎጀይ ዕቁብ መግቢያ</string>
+    <string name="login_subtitle">4-አሃዝ የሚስጥር ቁጥር (PIN) ያስገቡ</string>
+    <string name="pin_label">ሚስጥር ቁጥር (PIN)</string>
+    <string name="unlock_button">ክፈት</string>
+    <string name="use_fingerprint">በጣት አሻራ ክፈት</string>
+    <string name="pin_wrong_error">ያስገቡት PIN ትክክል አይደለም።</string>
+    <string name="pin_locked_wait">ብዙ የተሳሳተ ሙከራ! እባክዎ %1$d ሰከንድ ይጠብቁ።</string>
+
+    <string name="force_change_pin_title">ፓስዎርድ ቀይር</string>
+    <string name="force_change_pin_subtitle">ለፋይናንስ ደህንነት፣ አዲስ የተለየ 4-አሃዝ PIN መምረጥ ግዴታ ነው።</string>
+    <string name="new_pin_label">አዲስ 4-አሃዝ PIN</string>
+    <string name="confirm_pin_label">አዲሱን PIN ያረጋግጡ</string>
+    <string name="save_new_pin">አዲስ PIN አስቀምጥ</string>
+    <string name="pin_must_be_4_digits">PIN 4 አሃዞች (0–9) ብቻ መሆን አለበት።</string>
+    <string name="pin_cannot_be_default">አዲሱ PIN ከነባሪው PIN ጋር ተመሳሳይ መሆን አይችልም።</string>
+    <string name="pin_mismatch_error">ሁለቱም PIN አይመሳሰሉም።</string>
+
+    <!-- Dashboard -->
+    <string name="active_round_badge">ንቁ ዙር: %1$d</string>
+    <string name="stat_total_groups">ጠቅላላ ቡድኖች</string>
+    <string name="stat_total_members">ጠቅላላ አባላት</string>
+    <string name="stat_total_tickets">ጠቅላላ ቲኬቶች</string>
+    <string name="stat_total_collected">የተሰበሰበ ገንዘብ</string>
+    <string name="stat_total_outstanding">ያልተከፈለ ዕዳ</string>
+    <string name="quick_add_member">+ አዲስ አባል</string>
+    <string name="quick_record_payment">+ ክፍያ መዝግብ</string>
+    <string name="recent_activity">የቅርብ ጊዜ ክፍያዎች</string>
+    <string name="view_all">ሁሉንም እይ</string>
+    <string name="no_recent_payments">እስካሁን የተመዘገበ ክፍያ የለም።</string>
+    <string name="currency_birr">ብር</string>
+
+    <!-- Groups -->
+    <string name="groups_title">የዕቁብ ቡድኖች</string>
+    <string name="add_group">+ አዲስ ቡድን</string>
+    <string name="edit_group">ቡድን አርትዕ</string>
+    <string name="group_name">የቡድን ስም</string>
+    <string name="amount_per_share">የአንድ ዕጣ/አክሲዮን መጠን</string>
+    <string name="frequency">የዙር ጊዜ</string>
+    <string name="freq_daily">ዕለታዊ</string>
+    <string name="freq_weekly">ሳምንታዊ</string>
+    <string name="freq_monthly">ወርሃዊ</string>
+    <string name="total_rounds">ጠቅላላ ዙሮች</string>
+    <string name="start_et_date">የሚጀምርበት ቀን (ዓ/ም)</string>
+    <string name="optional_more_info">ተጨማሪ መረጃ</string>
+    <string name="notes_label">ማስታወሻ</string>
+    <string name="save_btn">አስቀምጥ</string>
+    <string name="cancel_btn">ሰርዝ</string>
+    <string name="view_group_btn">ቡድን እይ</string>
+    <string name="search_groups_hint">በቡድን ስም ፈልግ…</string>
+    <string name="filter_all">ሁሉም</string>
+    <string name="status_active">ንቁ</string>
+    <string name="status_completed">ተጠናቋል</string>
+    <string name="status_paused">ቆሟል</string>
+    <string name="round_label">ዙር %1$d/%2$d</string>
+    <string name="members_count_label">%1$d አባላት</string>
+    <string name="tickets_count_label">%1$d ቲኬቶች</string>
+    <string name="no_groups_empty">ገና የተመዘገበ ቡድን የለም። አዲስ ቡድን ይፍጠሩ።</string>
+    <string name="group_details_title">የቡድን ዝርዝር</string>
+    <string name="edit_btn">አርትዕ</string>
+
+    <!-- Members -->
+    <string name="members_title">አባላት</string>
+    <string name="add_member">+ አዲስ አባል</string>
+    <string name="full_name">ሙሉ ስም</string>
+    <string name="phone_number">ስልክ ቁጥር</string>
+    <string name="select_group">ቡድን ምረጥ</string>
+    <string name="share_count">የዕጣ/አክሲዮን ብዛት</string>
+    <string name="reg_et_date">የተመዘገበበት ቀን (ዓ/ም)</string>
+    <string name="address_label">አድራሻ</string>
+    <string name="guarantor_name">የዋስ ስም</string>
+    <string name="guarantor_phone">የዋስ ስልክ</string>
+    <string name="search_members_hint">በስም፣ ስልክ ወይም ቲኬት ፈልግ…</string>
+    <string name="unpaid_days_badge">ውዝፍ: %1$d ቀን</string>
+    <string name="unpaid_periods_badge">ውዝፍ: %1$d ጊዜ</string>
+    <string name="debt_amount_label">ዕዳ: %1$s ብር</string>
+    <string name="settled_badge">ተከፍሏል</string>
+    <string name="tickets_list_label">ቲኬቶች: %1$s</string>
+    <string name="no_members_empty">የተመዘገበ አባል የለም።</string>
+    <string name="create_group_first">መጀመሪያ የዕቁብ ቡድን ይፍጠሩ።</string>
+
+    <!-- Ethiopian Date Picker -->
+    <string name="et_day">ቀን</string>
+    <string name="et_month">ወር</string>
+    <string name="et_year">ዓመት (ዓ/ም)</string>
+    <string name="et_date_invalid">የተሳሳተ የኢትዮጵያ ቀን ነው።</string>
+
+    <!-- Payments 6-Step Flow -->
+    <string name="payment_title">ክፍያ መመዝገብ</string>
+    <string name="step_indicator">ደረጃ %1$d ከ 6</string>
+    <string name="step1_select_group">1. ቡድን ምረጥ</string>
+    <string name="step2_select_member">2. አባል ፈልግና ምረጥ</string>
+    <string name="step3_select_ticket">3. ቲኬት / ዕጣ ምረጥ</string>
+    <string name="step4_enter_amount">4. የክፍያ መጠን አስገባ</string>
+    <string name="step5_select_method">5. የክፍያ መንገድ ምረጥ</string>
+    <string name="step6_review_confirm">6. ገምግምና አረጋግጥ</string>
+    <string name="next_step">ቀጥል</string>
+    <string name="prev_step">ተመለስ</string>
+    <string name="method_cash">በጥሬ ገንዘብ (CASH)</string>
+    <string name="method_bank">በባንክ (BANK)</string>
+    <string name="confirm_payment_btn">ክፍያ አረጋግጥ</string>
+    <string name="confirm_payment_dialog_title">ክፍያው ይረጋገጥ?</string>
+    <string name="confirm_payment_dialog_msg">ለ %1$s (%2$s) %3$s ብር በ %4$s ይመዝገብ?</string>
+    <string name="duplicate_payment_error">ተመሳሳይ ክፍያ በቅርቡ ተመዝግቧል! ድግግሞሽን ለመከላከል ታግዷል።</string>
+    <string name="overpayment_error">ያስገቡት መጠን ከቀሪው ጠቅላላ የቲኬት ግዴታ (%1$s ብር) መብለጥ አይችልም።</string>
+    <string name="invalid_amount_error">ትክክለኛ የገንዘብ መጠን ያስገቡ።</string>
+    <string name="partial_pay_hint">የቀረ ውዝፍ ዕዳ: %1$s ብር (%2$d ቀን/ጊዜ)</string>
+    <string name="pay_one_share">1 ጊዜ (%1$s)</string>
+    <string name="pay_all_owed">ሙሉ ዕዳ (%1$s)</string>
+
+    <!-- Receipt -->
+    <string name="receipt_title">የክፍያ ደረሰኝ</string>
+    <string name="receipt_number">የደረሰኝ ቁጥር</string>
+    <string name="receipt_member">አባል</string>
+    <string name="receipt_group">ቡድን</string>
+    <string name="receipt_ticket">ቲኬት</string>
+    <string name="receipt_amount">የተከፈለ መጠን</string>
+    <string name="receipt_method">መንገድ</string>
+    <string name="receipt_date_time">ቀን እና ሰዓት</string>
+    <string name="receipt_remaining_debt">ቀሪ ዕዳ</string>
+    <string name="print_receipt">አትም</string>
+    <string name="export_pdf">PDF አውጣ</string>
+    <string name="export_excel">Excel አውጣ</string>
+    <string name="done_btn">ተጠናቋል</string>
+
+    <!-- More Menu -->
+    <string name="more_title">ተጨማሪ አገልግሎቶች</string>
+    <string name="menu_winner">ዕጣ (አሸናፊ መምረጥ)</string>
+    <string name="menu_history">የክፍያና የአሸናፊዎች ታሪክ</string>
+    <string name="menu_reports">ሪፖርቶች</string>
+    <string name="menu_about">ስለ መተግበሪያው</string>
+    <string name="menu_settings">ቅንብሮች እና ቋንቋ</string>
+    <string name="menu_backup">ባክአፕ እና መመለስ (Backup &amp; Restore)</string>
+
+    <!-- Winner Selection -->
+    <string name="winner_title">የጎጀይ ዕቁብ ዕጣ</string>
+    <string name="winner_locked_msg">የዚህ ዙር ክፍያ ሙሉ በሙሉ ስላልተሰበሰበ ዕጣ ማውጣት አይቻልም። የተሰበሰበ: %1$d/%2$d</string>
+    <string name="winner_unlocked_msg">የዚህ ዙር ክፍያ (%1$d/%2$d) 100%% ተሰብስቧል! አሸናፊ መምረጥ ይችላሉ።</string>
+    <string name="unpaid_tickets_header">ያልከፈሉ ቲኬቶች (%1$d)</string>
+    <string name="eligible_tickets_header">ለዕጣ ዝግጁ ቲኬቶች (%1$d)</string>
+    <string name="random_winner_btn">በዕጣ</string>
+    <string name="manual_winner_btn">በእጅ ምርጫ</string>
+    <string name="confirm_winner_title">አሸናፊው ይረጋገጥ?</string>
+    <string name="confirm_winner_msg">በዙር %1$d አሸናፊው %2$s (ቲኬት %3$s) በ %4$s ብር ይመዝገብ?</string>
+    <string name="no_eligible_tickets">ሁሉም ቲኬቶች አስቀድመው አሸንፈዋል።</string>
+    <string name="winner_saved_msg">አሸናፊው በትክክል ተመዝግቧል!</string>
+    <string name="round_prize_label">የዚህ ዙር የዕቁብ መጠን: %1$s ብር</string>
+
+    <!-- History & Reports -->
+    <string name="history_title">የጎጀይ ዕቁብ ታሪክ</string>
+    <string name="tab_payments_history">የክፍያ ታሪክ</string>
+    <string name="tab_winners_history">የአሸናፊዎች ታሪክ</string>
+    <string name="tab_audit_log">የሲስተም መዝገብ</string>
+    <string name="reports_title">የፋይናንስ ሪፖርቶች</string>
+    <string name="report_group_financial">1. የቡድን ፋይናንስ ሪፖርት</string>
+    <string name="report_member_payments">2. የአባል ክፍያ ሪፖርት</string>
+    <string name="report_outstanding_arrears">3. ያልተከፈለ ውዝፍ ዕዳ ሪፖርት</string>
+    <string name="report_payment_history">4. ዝርዝር የክፍያ ታሪክ</string>
+    <string name="report_winner_history">5. የአሸናፊዎች ታሪክ</string>
+    <string name="report_general_summary">6. አጠቃላይ የፋይናንስ ማጠቃለያ</string>
+    <string name="export_success">ፋይሉ በትክክል ተቀምጧል።</string>
+    <string name="export_failed">ፋይሉን ማውጣት አልተቻለም።</string>
+
+    <!-- Settings & Backup -->
+    <string name="settings_title">ቅንብሮች እና ቋንቋ</string>
+    <string name="language_section">ቋንቋ ይምረጡ</string>
+    <string name="lang_tigrinya">ትግርኛ (ነባሪ)</string>
+    <string name="lang_amharic">አማርኛ</string>
+    <string name="lang_english">English</string>
+    <string name="security_section">ደህንነት እና PIN</string>
+    <string name="change_pin_btn">PIN ቀይር</string>
+    <string name="current_pin_label">የአሁኑ PIN</string>
+    <string name="biometric_toggle">በጣት አሻራ መግቢያ</string>
+    <string name="device_lock_status">የስልክ መቆለፊያ (Device Lock): ንቁ</string>
+    <string name="device_id_label">የመሣሪያ መለያ: %1$s</string>
+    <string name="backup_title">ባክአፕ እና መመለስ</string>
+    <string name="backup_desc">ሁሉንም የቡድኖች፣ አባላት፣ ቲኬቶች እና ክፍያዎች ውሂብ ወደ ደህንነቱ የተጠበቀ ፋይል ያስቀምጡ ወይም ይመልሱ።</string>
+    <string name="backup_db_btn">ባክአፕ አውጣ</string>
+    <string name="restore_db_btn">ከባክአፕ መልስ</string>
+    <string name="export_excel_all_btn">ሁሉንም ወደ Excel አውጣ</string>
+    <string name="backup_success">ባክአፕ በትክክል ተቀምጧል!</string>
+    <string name="restore_success">ውሂቡ በትክክል ተመልሷል!</string>
+    <string name="restore_invalid">ይህ ፋይል ትክክለኛ የጎጀይ ዕቁብ ባክአፕ አይደለም።</string>
+    <string name="about_title">ስለ ጎጀይ ዕቁብ</string>
+    <string name="about_body">ጎጀይ ዕቁብ (Gojey Equb) 100%% ያለ ኢንተርኔት የሚሰራ ዘመናዊ የዕቁብ አስተዳደር ስርዓት ነው። በትግርኛ፣ አማርኛ እና እንግሊዝኛ በኢትዮጵያ ቀን አቆጣጠር እና ዕለታዊ ውዝፍ ዕዳ ስሌት ይሰራል።</string>
+    <string name="validation_required">ይህ ቦታ መሞላት አለበት።</string>
+    <string name="validation_positive_number">ከ 0 በላይ ቁጥር ያስገቡ።</string>
+</resources>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gojey Equb</string>
+    <string name="app_tagline">Modern Offline Equb Manager</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_members">Members</string>
+    <string name="nav_payments">Payments</string>
+    <string name="nav_more">More</string>
+
+    <!-- Security & Anti-Tampering Gates -->
+    <string name="auto_time_blocked_title">Automatic Date &amp; Time Required</string>
+    <string name="auto_time_blocked_msg">Your phone Date &amp; Time is not set to Automatic! To protect daily arrears calculations, open Settings and enable Automatic Date &amp; Time before entering the app.</string>
+    <string name="open_date_settings">Open Date &amp; Time Settings</string>
+    <string name="recheck_now">Check Again</string>
+
+    <string name="device_blocked_title">Unauthorized Device</string>
+    <string name="device_blocked_msg">This installation is not bound to this device or was copied via an unauthorized APK transfer (Xender/ShareIt). Access is blocked to protect financial records.</string>
+    <string name="device_integrity_failed">Application signature integrity check failed.</string>
+
+    <string name="login_title">Gojey Equb Login</string>
+    <string name="login_subtitle">Enter your 4-digit security PIN</string>
+    <string name="pin_label">Security PIN</string>
+    <string name="unlock_button">Unlock</string>
+    <string name="use_fingerprint">Unlock with Fingerprint</string>
+    <string name="pin_wrong_error">Incorrect PIN entered.</string>
+    <string name="pin_locked_wait">Too many failed attempts! Wait %1$d seconds.</string>
+
+    <string name="force_change_pin_title">Change PIN</string>
+    <string name="force_change_pin_subtitle">For financial security, you must set a new 4-digit PIN before accessing the dashboard.</string>
+    <string name="new_pin_label">New 4-Digit PIN</string>
+    <string name="confirm_pin_label">Confirm New PIN</string>
+    <string name="save_new_pin">Save New PIN</string>
+    <string name="pin_must_be_4_digits">PIN must be exactly 4 numeric digits (0–9).</string>
+    <string name="pin_cannot_be_default">New PIN cannot match the default PIN.</string>
+    <string name="pin_mismatch_error">PIN entries do not match.</string>
+
+    <!-- Dashboard -->
+    <string name="active_round_badge">Active Round: %1$d</string>
+    <string name="stat_total_groups">Total Groups</string>
+    <string name="stat_total_members">Total Members</string>
+    <string name="stat_total_tickets">Total Tickets</string>
+    <string name="stat_total_collected">Total Collected</string>
+    <string name="stat_total_outstanding">Total Outstanding</string>
+    <string name="quick_add_member">+ New Member</string>
+    <string name="quick_record_payment">+ Record Payment</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="view_all">View All</string>
+    <string name="no_recent_payments">No payments recorded yet.</string>
+    <string name="currency_birr">ETB</string>
+
+    <!-- Groups -->
+    <string name="groups_title">Equb Groups</string>
+    <string name="add_group">+ New Group</string>
+    <string name="edit_group">Edit Group</string>
+    <string name="group_name">Group Name</string>
+    <string name="amount_per_share">Amount per Share</string>
+    <string name="frequency">Frequency</string>
+    <string name="freq_daily">Daily</string>
+    <string name="freq_weekly">Weekly</string>
+    <string name="freq_monthly">Monthly</string>
+    <string name="total_rounds">Total Rounds</string>
+    <string name="start_et_date">Start Date (Ethiopian)</string>
+    <string name="optional_more_info">More Info (Optional)</string>
+    <string name="notes_label">Notes</string>
+    <string name="save_btn">SAVE</string>
+    <string name="cancel_btn">CANCEL</string>
+    <string name="view_group_btn">VIEW GROUP</string>
+    <string name="search_groups_hint">Search groups…</string>
+    <string name="filter_all">All</string>
+    <string name="status_active">Active</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_paused">Paused</string>
+    <string name="round_label">Round %1$d/%2$d</string>
+    <string name="members_count_label">%1$d Members</string>
+    <string name="tickets_count_label">%1$d Tickets</string>
+    <string name="no_groups_empty">No Equb groups yet. Create your first group.</string>
+    <string name="group_details_title">Group Details</string>
+    <string name="edit_btn">Edit</string>
+
+    <!-- Members -->
+    <string name="members_title">Members</string>
+    <string name="add_member">+ New Member</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="select_group">Select Group</string>
+    <string name="share_count">Number of Shares</string>
+    <string name="reg_et_date">Registration Date (Ethiopian)</string>
+    <string name="address_label">Address</string>
+    <string name="guarantor_name">Guarantor Name</string>
+    <string name="guarantor_phone">Guarantor Phone</string>
+    <string name="search_members_hint">Search by name, phone, or ticket…</string>
+    <string name="unpaid_days_badge">Unpaid: %1$d days</string>
+    <string name="unpaid_periods_badge">Unpaid: %1$d periods</string>
+    <string name="debt_amount_label">Debt: %1$s ETB</string>
+    <string name="settled_badge">Up to date</string>
+    <string name="tickets_list_label">Tickets: %1$s</string>
+    <string name="no_members_empty">No members registered yet.</string>
+    <string name="create_group_first">Please create an Equb group first.</string>
+
+    <!-- Ethiopian Date Picker -->
+    <string name="et_day">Day</string>
+    <string name="et_month">Month</string>
+    <string name="et_year">Year (E.C.)</string>
+    <string name="et_date_invalid">Invalid Ethiopian date.</string>
+
+    <!-- Payments 6-Step Flow -->
+    <string name="payment_title">Record Payment</string>
+    <string name="step_indicator">Step %1$d of 6</string>
+    <string name="step1_select_group">1. Select Group</string>
+    <string name="step2_select_member">2. Search &amp; Select Member</string>
+    <string name="step3_select_ticket">3. Select Ticket / Share</string>
+    <string name="step4_enter_amount">4. Enter Payment Amount</string>
+    <string name="step5_select_method">5. Select Payment Method</string>
+    <string name="step6_review_confirm">6. Review &amp; Confirm</string>
+    <string name="next_step">Next</string>
+    <string name="prev_step">Back</string>
+    <string name="method_cash">CASH</string>
+    <string name="method_bank">BANK</string>
+    <string name="confirm_payment_btn">CONFIRM PAYMENT</string>
+    <string name="confirm_payment_dialog_title">Confirm Payment?</string>
+    <string name="confirm_payment_dialog_msg">Record %3$s ETB for %1$s (%2$s) via %4$s?</string>
+    <string name="duplicate_payment_error">Duplicate payment detected within a short window! Blocked for safety.</string>
+    <string name="overpayment_error">Amount cannot exceed remaining ticket obligation (%1$s ETB).</string>
+    <string name="invalid_amount_error">Enter a valid positive amount.</string>
+    <string name="partial_pay_hint">Outstanding arrears: %1$s ETB (%2$d periods)</string>
+    <string name="pay_one_share">1 Share (%1$s)</string>
+    <string name="pay_all_owed">Full Arrears (%1$s)</string>
+
+    <!-- Receipt -->
+    <string name="receipt_title">Payment Receipt</string>
+    <string name="receipt_number">Receipt #</string>
+    <string name="receipt_member">Member</string>
+    <string name="receipt_group">Group</string>
+    <string name="receipt_ticket">Ticket #</string>
+    <string name="receipt_amount">Amount Paid</string>
+    <string name="receipt_method">Method</string>
+    <string name="receipt_date_time">Ethiopian Date &amp; Time</string>
+    <string name="receipt_remaining_debt">Remaining Debt</string>
+    <string name="print_receipt">Print</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="export_excel">Export Excel</string>
+    <string name="done_btn">Done</string>
+
+    <!-- More Menu -->
+    <string name="more_title">More Services</string>
+    <string name="menu_winner">Winner Selection</string>
+    <string name="menu_history">History</string>
+    <string name="menu_reports">Reports</string>
+    <string name="menu_about">About</string>
+    <string name="menu_settings">Settings &amp; Language</string>
+    <string name="menu_backup">Backup and Restore</string>
+
+    <!-- Winner Selection -->
+    <string name="winner_title">Equb Winner Selection</string>
+    <string name="winner_locked_msg">Round collection is incomplete so winner selection is locked. Collected: %1$d/%2$d</string>
+    <string name="winner_unlocked_msg">100%% of round tickets (%1$d/%2$d) are collected! Ready to select a winner.</string>
+    <string name="unpaid_tickets_header">Unpaid Tickets (%1$d)</string>
+    <string name="eligible_tickets_header">Eligible Tickets (%1$d)</string>
+    <string name="random_winner_btn">RANDOM WINNER</string>
+    <string name="manual_winner_btn">MANUAL WINNER</string>
+    <string name="confirm_winner_title">Confirm Round Winner?</string>
+    <string name="confirm_winner_msg">Confirm %2$s (Ticket %3$s) as Round %1$d winner for %4$s ETB?</string>
+    <string name="no_eligible_tickets">All tickets have already won in this cycle.</string>
+    <string name="winner_saved_msg">Winner saved successfully!</string>
+    <string name="round_prize_label">Round Pot: %1$s ETB</string>
+
+    <!-- History & Reports -->
+    <string name="history_title">Gojey Equb History</string>
+    <string name="tab_payments_history">Payments</string>
+    <string name="tab_winners_history">Winners</string>
+    <string name="tab_audit_log">Audit Log</string>
+    <string name="reports_title">Financial Reports</string>
+    <string name="report_group_financial">1. Group Financial Report</string>
+    <string name="report_member_payments">2. Member Payment Report</string>
+    <string name="report_outstanding_arrears">3. Outstanding Payments / Arrears</string>
+    <string name="report_payment_history">4. Payment History</string>
+    <string name="report_winner_history">5. Winner History</string>
+    <string name="report_general_summary">6. General Financial Summary</string>
+    <string name="export_success">File exported successfully.</string>
+    <string name="export_failed">Failed to export file.</string>
+
+    <!-- Settings & Backup -->
+    <string name="settings_title">Settings &amp; Language</string>
+    <string name="language_section">App Language</string>
+    <string name="lang_tigrinya">ትግርኛ (Tigrinya)</string>
+    <string name="lang_amharic">አማርኛ (Amharic)</string>
+    <string name="lang_english">English</string>
+    <string name="security_section">Security &amp; PIN</string>
+    <string name="change_pin_btn">Change PIN</string>
+    <string name="current_pin_label">Current PIN</string>
+    <string name="biometric_toggle">Fingerprint Unlock</string>
+    <string name="device_lock_status">Device Binding Lock: Active</string>
+    <string name="device_id_label">Bound Device ID: %1$s</string>
+    <string name="backup_title">Backup &amp; Restore</string>
+    <string name="backup_desc">Export all groups, members, tickets, payments, and winners offline, or restore with automatic safety backup.</string>
+    <string name="backup_db_btn">Backup Database</string>
+    <string name="restore_db_btn">Restore Database</string>
+    <string name="export_excel_all_btn">Export All to Excel</string>
+    <string name="backup_success">Database backup exported successfully!</string>
+    <string name="restore_success">Database restored safely!</string>
+    <string name="restore_invalid">Invalid Gojey Equb backup file.</string>
+    <string name="about_title">About Gojey Equb</string>
+    <string name="about_body">Gojey Equb is a 100%% offline Ethiopian Equb management system supporting Tigrinya, Amharic, and English, full Ethiopian Calendar &amp; Time, cumulative daily arrears, and 100%% round collection verification.</string>
+    <string name="validation_required">This field is required.</string>
+    <string name="validation_positive_number">Enter a number greater than 0.</string>
+</resources>

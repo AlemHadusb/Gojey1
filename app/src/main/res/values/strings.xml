@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ጎጀይ ዕቁብ</string>
+    <string name="app_tagline">ዘመናዊ ምሕደራ ዕቁብ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">ቀንዲ ገፅ</string>
+    <string name="nav_groups">ጉሩፓት</string>
+    <string name="nav_members">ዓማዊል</string>
+    <string name="nav_payments">ክፍሊት</string>
+    <string name="nav_more">ተወሳኺ</string>
+
+    <!-- Security & Anti-Tampering Gates -->
+    <string name="auto_time_blocked_title">ኦቶማቲክ ዕለትን ሰዓትን የድሊ</string>
+    <string name="auto_time_blocked_msg">ዕለትን ሰዓትን ስልክኹም ኣብ ኦቶማቲክ (Automatic) ኣይኮነን! እቲ ኣፕሊኬሽን ንምኽፋት ቅድም ኣብ Settings ኣቲኹም Date &amp; Time ናብ Automatic ኣስተኻኽሉ።</string>
+    <string name="open_date_settings">ናብ Date &amp; Time Settings ክፈት</string>
+    <string name="recheck_now">ዳግማይ ፈትሽ</string>
+
+    <string name="device_blocked_title">ዘይተፈቕደ መሳርሒ</string>
+    <string name="device_blocked_msg">እዚ ኣፕሊኬሽን ምስዚ ስልኪ ኣይተኣሳሰረን ወይ ብዘይፍቓድ (Xender/APK) ተቐዲሑ እዩ። ንውሕስነት ሓበሬታ ምኽፋት ኣይክእልን።</string>
+    <string name="device_integrity_failed">ቅንዕና ፋይል ኣፕሊኬሽን ኣይተረጋገፀን።</string>
+
+    <string name="login_title">መእተዊ ጎጀይ ዕቁብ</string>
+    <string name="login_subtitle">4-ኣሃዝ ናይ ምስጢር ቁፅሪ (PIN) የእትዉ</string>
+    <string name="pin_label">ምስጢር ቁፅሪ (PIN)</string>
+    <string name="unlock_button">ክፈት</string>
+    <string name="use_fingerprint">ብኣሻራ ኣፃብዕቲ ክፈት</string>
+    <string name="pin_wrong_error">ዝኣተወ ቁፅሪ PIN ግጉይ እዩ።</string>
+    <string name="pin_locked_wait">ብዙሕ ግጉይ ፈተነ! %1$d ካልኢት ተፀበዩ።</string>
+
+    <string name="force_change_pin_title">ፓስዎርድ ቀይር</string>
+    <string name="force_change_pin_subtitle">ንውሕስነት ፋይናንስ፣ ሓድሽ ካልእ 4-ኣሃዝ PIN ክትመርፁ ግድን እዩ።</string>
+    <string name="new_pin_label">ሓድሽ 4-ኣሃዝ PIN</string>
+    <string name="confirm_pin_label">ሓድሽ PIN ኣረጋግፅ</string>
+    <string name="save_new_pin">ሓድሽ PIN ኣቐምጥ</string>
+    <string name="pin_must_be_4_digits">PIN 4 ኣሃዛት (0–9) ጥራሕ ክኸውን ኣለዎ።</string>
+    <string name="pin_cannot_be_default">ሓድሽ PIN ምስቲ ነባሪ PIN ክመሳሰል ኣይክእልን።</string>
+    <string name="pin_mismatch_error">ክልቲኡ ዝኣተወ PIN ኣይመሳሰልን።</string>
+
+    <!-- Dashboard -->
+    <string name="active_round_badge">ንጡፍ ዙር: %1$d</string>
+    <string name="stat_total_groups">ጠቕላላ ጉሩፓት</string>
+    <string name="stat_total_members">ጠቕላላ ዓማዊል</string>
+    <string name="stat_total_tickets">ጠቕላላ ቲኬታት</string>
+    <string name="stat_total_collected">ዝተኣከበ ገንዘብ</string>
+    <string name="stat_total_outstanding">ዘይተኸፍለ</string>
+    <string name="quick_add_member">+ ሓድሽ ኣባል</string>
+    <string name="quick_record_payment">+ ክፍሊት ኣእቱ</string>
+    <string name="recent_activity">ናይ ቀረባ እዋን ክፍሊታት</string>
+    <string name="view_all">ኩሉ ርአ</string>
+    <string name="no_recent_payments">ክሳብ ሕዚ ዝተመዝገበ ክፍሊት የለን።</string>
+    <string name="currency_birr">ብር</string>
+
+    <!-- Groups -->
+    <string name="groups_title">ጉሩፓት ዕቁብ</string>
+    <string name="add_group">+ ሓድሽ ጉሩፕ</string>
+    <string name="edit_group">ጉሩፕ ኣስተኻኽል</string>
+    <string name="group_name">ስም ጉሩፕ</string>
+    <string name="amount_per_share">መጠን ገንዘብ ንሓደ ኣክሲዮን</string>
+    <string name="frequency">ግዜ ዙር</string>
+    <string name="freq_daily">መዓልታዊ</string>
+    <string name="freq_weekly">ሰሙናዊ</string>
+    <string name="freq_monthly">ወርሓዊ</string>
+    <string name="total_rounds">ጠቕላላ ዙራት</string>
+    <string name="start_et_date">ዝጅምረሉ ዕለት (ዓ/ም)</string>
+    <string name="optional_more_info">ተወሳኺ ሓበሬታ</string>
+    <string name="notes_label">መዘኻኸሪ</string>
+    <string name="save_btn">ኣቐምጥ</string>
+    <string name="cancel_btn">ኣትርፍ</string>
+    <string name="view_group_btn">ጉሩፕ ርአ</string>
+    <string name="search_groups_hint">ብስም ጉሩፕ ድለ…</string>
+    <string name="filter_all">ኩሉ</string>
+    <string name="status_active">ንጡፍ</string>
+    <string name="status_completed">ተዛዚሙ</string>
+    <string name="status_paused">ተቛሪፁ</string>
+    <string name="round_label">ዙር %1$d/%2$d</string>
+    <string name="members_count_label">%1$d ኣባላት</string>
+    <string name="tickets_count_label">%1$d ቲኬታት</string>
+    <string name="no_groups_empty">ገና ዝተመዝገበ ጉሩፕ የለን። ሓድሽ ጉሩፕ ይፍጠሩ።</string>
+    <string name="group_details_title">ዝርዝር ጉሩፕ</string>
+    <string name="edit_btn">ኣስተኻኽል</string>
+
+    <!-- Members -->
+    <string name="members_title">ዓማዊል (ኣባላት)</string>
+    <string name="add_member">+ ሓድሽ ኣባል</string>
+    <string name="full_name">ሙሉእ ስም</string>
+    <string name="phone_number">ቁፅሪ ስልኪ</string>
+    <string name="select_group">ጉሩፕ ምረፅ</string>
+    <string name="share_count">ብዝሒ ኣክሲዮን</string>
+    <string name="reg_et_date">ዝተመዝገበሉ ዕለት (ዓ/ም)</string>
+    <string name="address_label">ኣድራሻ</string>
+    <string name="guarantor_name">ስም ዋሓስ</string>
+    <string name="guarantor_phone">ስልኪ ዋሓስ</string>
+    <string name="search_members_hint">ብስም፣ ስልኪ ወይ ቲኬት ድለ…</string>
+    <string name="unpaid_days_badge">ውዝፍ: %1$d መዓልቲ</string>
+    <string name="unpaid_periods_badge">ውዝፍ: %1$d ግዜ</string>
+    <string name="debt_amount_label">ዕዳ: %1$s ብር</string>
+    <string name="settled_badge">ተኸፊሉ</string>
+    <string name="tickets_list_label">ቲኬታት: %1$s</string>
+    <string name="no_members_empty">ዝተመዝገበ ኣባል የለን።</string>
+    <string name="create_group_first">ቅድም ጉሩፕ ዕቁብ ይፍጠሩ።</string>
+
+    <!-- Ethiopian Date Picker -->
+    <string name="et_day">መዓልቲ</string>
+    <string name="et_month">ወርሒ</string>
+    <string name="et_year">ዓመት (ዓ/ም)</string>
+    <string name="et_date_invalid">ግጉይ ዕለት ኢትዮጵያ እዩ።</string>
+
+    <!-- Payments 6-Step Flow -->
+    <string name="payment_title">ክፍሊት ምምዝጋብ</string>
+    <string name="step_indicator">ስጉምቲ %1$d ካብ 6</string>
+    <string name="step1_select_group">1. ጉሩፕ ምረፅ</string>
+    <string name="step2_select_member">2. ኣባል ድለን ምረፅን</string>
+    <string name="step3_select_ticket">3. ቲኬት / ኣክሲዮን ምረፅ</string>
+    <string name="step4_enter_amount">4. መጠን ክፍሊት ኣእቱ</string>
+    <string name="step5_select_method">5. መንገዲ ክፍሊት ምረፅ</string>
+    <string name="step6_review_confirm">6. ርአን ኣረጋግፅን</string>
+    <string name="next_step">ቀፅል</string>
+    <string name="prev_step">ተመለስ</string>
+    <string name="method_cash">ብጥረ ገንዘብ (CASH)</string>
+    <string name="method_bank">ብባንኪ (BANK)</string>
+    <string name="confirm_payment_btn">ክፍሊት ኣረጋግፅ</string>
+    <string name="confirm_payment_dialog_title">ክፍሊት ይረጋገፅ?</string>
+    <string name="confirm_payment_dialog_msg">ን %1$s (%2$s) መጠን %3$s ብር ብ %4$s ክምዝገብ ድዩ?</string>
+    <string name="duplicate_payment_error">ተመሳሳሊ ክፍሊት ኣብዚ ቀረባ ሰዓት ተመዝጊቡ እዩ! ድግግሞሽ ንምክልኻል ተዓጊቱ።</string>
+    <string name="overpayment_error">ዝኣተወ መጠን ካብ ዝተረፈ ጠቕላላ ግቡእ ቲኬት (%1$s ብር) ክበልፅ ኣይክእልን።</string>
+    <string name="invalid_amount_error">ትኽክለኛ መጠን ገንዘብ የእትዉ።</string>
+    <string name="partial_pay_hint">ዝተረፈ ውዝፍ ዕዳ: %1$s ብር (%2$d መዓልቲ/ግዜ)</string>
+    <string name="pay_one_share">1 ግዜ (%1$s)</string>
+    <string name="pay_all_owed">ሙሉእ ዕዳ (%1$s)</string>
+
+    <!-- Receipt -->
+    <string name="receipt_title">ቅብሊት ክፍሊት</string>
+    <string name="receipt_number">ቁፅሪ ቅብሊት</string>
+    <string name="receipt_member">ኣባል</string>
+    <string name="receipt_group">ጉሩፕ</string>
+    <string name="receipt_ticket">ቲኬት</string>
+    <string name="receipt_amount">ዝተኸፍለ መጠን</string>
+    <string name="receipt_method">መንገዲ</string>
+    <string name="receipt_date_time">ዕለትን ሰዓትን</string>
+    <string name="receipt_remaining_debt">ዝተረፈ ዕዳ</string>
+    <string name="print_receipt">ሕተም</string>
+    <string name="export_pdf">PDF ኣውፅእ</string>
+    <string name="export_excel">Excel ኣውፅእ</string>
+    <string name="done_btn">ተወዲኡ</string>
+
+    <!-- More Menu -->
+    <string name="more_title">ተወሳኺ ኣገልግሎታት</string>
+    <string name="menu_winner">ዕጫ (ተዓዋቲ ምምራፅ)</string>
+    <string name="menu_history">ታሪኽ ክፍሊትን ተዓወትትን</string>
+    <string name="menu_reports">ሪፖርታት</string>
+    <string name="menu_about">ሓበሬታ ኣፕሊኬሽን</string>
+    <string name="menu_settings">ቅንብራትን ቋንቋን</string>
+    <string name="menu_backup">ባክኣፕን ምምላስን (Backup &amp; Restore)</string>
+
+    <!-- Winner Selection -->
+    <string name="winner_title">ዕጫ ጎጀይ ዕቁብ</string>
+    <string name="winner_locked_msg">ኩሉ ናይዚ ዙር ክፍሊት ስለዘይተኣከበ ዕጫ ክወፅእ ኣይክእልን። ዝተኣከበ: %1$d/%2$d</string>
+    <string name="winner_unlocked_msg">ኩሉ ናይዚ ዙር ክፍሊት (%1$d/%2$d) 100%% ተኣኪቡ እዩ! ዕጫ ክወፅእ ይከኣል እዩ።</string>
+    <string name="unpaid_tickets_header">ዘይከፈሉ ቲኬታት (%1$d)</string>
+    <string name="eligible_tickets_header">ንዕጫ ዝተዳለዉ ቲኬታት (%1$d)</string>
+    <string name="random_winner_btn">ብዕጫ</string>
+    <string name="manual_winner_btn">ብኢድ ዓላዊ</string>
+    <string name="confirm_winner_title">ተዓዋቲ ዕቁብ ይረጋገፅ?</string>
+    <string name="confirm_winner_msg">ኣብ ዙር %1$d ተዓዋቲ %2$s (ቲኬት %3$s) ብ %4$s ብር ክረጋገፅ ድዩ?</string>
+    <string name="no_eligible_tickets">ኩሎም ቲኬታት ቅድም ተዓዊቶም እዮም።</string>
+    <string name="winner_saved_msg">ተዓዋቲ ብትኽክል ተመዝጊቡ!</string>
+    <string name="round_prize_label">ናይዚ ዙር ዕቁብ መጠን: %1$s ብር</string>
+
+    <!-- History & Reports -->
+    <string name="history_title">ታሪኽ ጎጀይ ዕቁብ</string>
+    <string name="tab_payments_history">ታሪኽ ክፍሊት</string>
+    <string name="tab_winners_history">ታሪኽ ተዓወትቲ</string>
+    <string name="tab_audit_log">ናይ ስርዓት መዝገብ</string>
+    <string name="reports_title">ሪፖርታት ፋይናንስ</string>
+    <string name="report_group_financial">1. ናይ ጉሩፕ ፋይናንስ ሪፖርት</string>
+    <string name="report_member_payments">2. ናይ ኣባል ክፍሊት ሪፖርት</string>
+    <string name="report_outstanding_arrears">3. ዘይተኸፍለ ውዝፍ ዕዳ ሪፖርት</string>
+    <string name="report_payment_history">4. ዝርዝር ታሪኽ ክፍሊት</string>
+    <string name="report_winner_history">5. ታሪኽ ተዓወትቲ</string>
+    <string name="report_general_summary">6. ሓፈሻዊ ፋይናንስ ፀብፃብ</string>
+    <string name="export_success">ፋይል ብትኽክል ተቐሚጡ።</string>
+    <string name="export_failed">ምውፃእ ፋይል ኣይተሳኸዐን።</string>
+
+    <!-- Settings & Backup -->
+    <string name="settings_title">ቅንብራትን ቋንቋን</string>
+    <string name="language_section">ቋንቋ ምረፅ</string>
+    <string name="lang_tigrinya">ትግርኛ (ቀንዲ)</string>
+    <string name="lang_amharic">አማርኛ</string>
+    <string name="lang_english">English</string>
+    <string name="security_section">ውሕስነትን ምስጢር ቁፅርን</string>
+    <string name="change_pin_btn">PIN ቀይር</string>
+    <string name="current_pin_label">ሕዚ ዘሎ PIN</string>
+    <string name="biometric_toggle">ብኣሻራ ኣፃብዕቲ መእተዊ</string>
+    <string name="device_lock_status">ስልኪ መእሰሪ (Device Lock): ንጡፍ</string>
+    <string name="device_id_label">መለለዪ ስልኪ: %1$s</string>
+    <string name="backup_title">ባክኣፕን ምምላስን</string>
+    <string name="backup_desc">ኩሉ ዳታ ጉሩፓት፣ ኣባላት፣ ቲኬታትን ክፍሊታትን ናብ ውሑስ ፋይል ኣቐምጥ ወይ ካብ ባክኣፕ ምለስ።</string>
+    <string name="backup_db_btn">ዳታ ባክኣፕ ኣውፅእ</string>
+    <string name="restore_db_btn">ካብ ባክኣፕ ምለስ</string>
+    <string name="export_excel_all_btn">ኩሉ ናብ Excel ኣውፅእ</string>
+    <string name="backup_success">ባክኣፕ ብትኽክል ተቐሚጡ!</string>
+    <string name="restore_success">ዳታ ብትኽክል ተመሊሱ (ናይ ድሕነት ቅዳሕ ተቐሚጡ)!</string>
+    <string name="restore_invalid">እዚ ፋይል ቅኑዕ ባክኣፕ ጎጀይ ዕቁብ ኣይኮነን።</string>
+    <string name="about_title">ብዛዕባ ጎጀይ ዕቁብ</string>
+    <string name="about_body">ጎጀይ ዕቁብ (Gojey Equb) 100%% ብዘይ ኢንተርኔት ዝሰርሕ ዘመናዊ ስርዓት ምሕደራ ዕቁብ እዩ። ብትግርኛ፣ አማርኛን እንግሊዝኛን ብዕለተ ኢትዮጵያን ውዝፍ ዕዳ ቀመርን ይሰርሕ።</string>
+    <string name="validation_required">እዚ ቦታ ክምላእ ግድን እዩ።</string>
+    <string name="validation_positive_number">ካብ 0 ዝዓቢ ቁፅሪ የእትዉ።</string>
+</resources>
